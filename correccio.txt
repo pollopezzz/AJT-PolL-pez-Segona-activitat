@@ -1,0 +1,16 @@
+Exercici 1. 1.75/2
+  Mostres malament els últims 5 volums (senzillament era llista_volums[:-5]
+
+Exercici 2. 2/2
+  
+Exercici 3. 1.75/2
+La clau "curs" havia de contenir un string, no una llista.
+  
+Exercici 4. 2/2
+
+Jupyter: 1/1
+El que no sigui avaluable millor no ho deixis en el Jupyter (elimina les línies de codi que sobrin)
+
+Github: 1/1
+
+Nota final: 9.5/10
